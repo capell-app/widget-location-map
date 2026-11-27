@@ -6,6 +6,7 @@
     "kind": "package",
     "capellApiVersion": "^1.0",
     "version": "1.0.0",
+    "launchStatus": "preview",
     "description": "A numbered list of up to twenty places with addresses and OpenStreetMap links, plus a map that loads on request.",
     "product": {
         "group": "Capell Essentials",
