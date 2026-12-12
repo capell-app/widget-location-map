@@ -2,7 +2,7 @@
     "name": "capell-app/widget-location-map",
     "description": "Location list widget for Capell pages with addresses, OpenStreetMap links and an interactive map that loads only on request. Needs Layout Builder.",
     "type": "library",
-    "license": "proprietary",
+    "license": "MIT",
     "require": {
         "php": "^8.4",
         "capell-app/admin": "^1.0",
